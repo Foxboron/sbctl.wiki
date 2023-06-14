@@ -1,3 +1,11 @@
+# Grub "error: prohibited by secure boot policy"
+
+When grub detecs Secure Boot is enabled, it will turn off several features to remove attack surface. One of these features are `insmod` which allows side-loading of Grub modules during boot.
+
+To boot Grub with Secure Boot, all the needed modules needs to be compiled into the binary before signing. This can be done with `grub-mkstandalone` or passing modules to `grub-install`.
+
+See: https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot#shim_with_key_and_GRUB
+
 # Option ROM
 (Work in progress)
 
