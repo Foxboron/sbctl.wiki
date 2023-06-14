@@ -8,8 +8,8 @@ These files are usually signed by the `Microsoft Corporation UEFI CA 2011`.
 The image below displays the process in a simplified fashion.
 
 
-![](https://edk2-docs.gitbook.io/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-M5spcXCRu82SfMZIemU%2F-M5sphCby0TUlHRNiNkZ%2F-M5spoo4UIOYinNkvqZQ%2Fimage2.png?generation=1587944071800213&alt=media)
-(From: https://edk2-docs.gitbook.io/understanding-the-uefi-secure-boot-chain/secure_boot_chain_in_uefi/uefi_secure_boot)
+![](https://tianocore-docs.github.io/Understanding_UEFI_Secure_Boot_Chain/draft/media/image2.png)
+(From: https://tianocore-docs.github.io/Understanding_UEFI_Secure_Boot_Chain/draft/secure_boot_chain_in_uefi/uefi_secure_boot.html)
 
 The effect of this, depending on the hardware, is essentially "soft bricking" the device. If you don't have any iGPU but your nvidia card has Option ROM that fails to validate, you might not have any way to display graphics. This would prevent you from turning off secure boot.
 
